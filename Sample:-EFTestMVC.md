@@ -19,7 +19,12 @@
         }
 ```
 7. Add the [TestController](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Controllers-TestController).
-8. Add the Views for Test: [Index](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Views-Test-Index), [Create](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Views-Test-Create), [Details](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Views-Test-Details), [Edit](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Views-Test-Edit) and [Delete](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Views-Test-Delete).
+8. In the Views folder, add a sub-folder named Test. In the Views/Test folder:
+* Add [Index](https://github.com/etmendz/Mendz/wiki/Sample:-MVC-Views-Test-Index)
+* Add [Create](https://github.com/etmendz/Mendz/wiki/Sample:-MVC-Views-Test-Create)
+* Add [Details](https://github.com/etmendz/Mendz/wiki/Sample:-MVC-Views-Test-Details)
+* Add [Edit](https://github.com/etmendz/Mendz/wiki/Sample:-MVC-Views-Test-Edit)
+* Add [Delete](https://github.com/etmendz/Mendz/wiki/Sample:-MVC-Views-Test-Delete).
 9. Setup [TestDB](https://github.com/etmendz/Mendz/wiki/Sample:-TestDB).
 10. Build and run EFTestMVC (Debug). In the launched browser's address bar, append "/Test" (without quotes) to the URL and press enter.
 
