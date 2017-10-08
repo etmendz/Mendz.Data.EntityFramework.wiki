@@ -1,4 +1,4 @@
-1. In EFTestMVC's Views folder, create a folder named Test (if not present).
+1. In [EFTestMVC](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC)'s Views folder, create a folder named Test (if not present).
 2. In EFTestMVC's Views/Test folder, add a file named Index.cshtml and enter the following:
 ```
 @model IEnumerable<TestModels.Test>
