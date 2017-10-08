@@ -1,15 +1,20 @@
-In this sample, the TestDbContext class library must add a reference [Microsoft.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.SqlServer/).
+1. In Visual Studio, create a class library project called TestDbContext.
+2. Add a reference to Mendz.Data.
+3. Add a reference to Mendz.Data.EntityFramework.
+4. Add a reference to [Microsoft.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.SqlServer/).
+5. Add a reference to TestModels.
+6. Add a class file named TestContext.cs, and enter the following:
 ```C#
 using Mendz.Data;
 using Mendz.Data.EntityFramework;
 using Microsoft.EntityFrameworkCore;
-///using TestModels;
+using TestModels;
 
 namespace TestDbContext
 {
     public class TestContext : DbContext
     {
-        //public DbSet<Xxx> Xxx { get; set; }
+        public DbSet<Test> Test { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
@@ -17,7 +22,6 @@ namespace TestDbContext
         }
     }
 }
-
 ```
 In order for this to work in an application, appsettings.json must contain an entry/section for DataSettings.
 ```C#
