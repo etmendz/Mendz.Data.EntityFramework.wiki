@@ -1,4 +1,4 @@
-1. In Visual Studio, create a class library project called EFTestRepositories.
+1. In Visual Studio, create a .Net Core class library project called EFTestRepositories.
 2. Add a reference to [Mendz.Data](https://www.nuget.org/packages/Mendz.Data).
 3. Add a reference to [Mendz.Data.EntityFramework](https://www.nuget.org/packages/Mendz.Data.EntityFramework).
 4. Add a reference to [TestDbContext](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-TestDbContext).
