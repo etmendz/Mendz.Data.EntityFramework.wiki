@@ -1,8 +1,8 @@
 1. In Visual Studio, create a class library project called EFTestRepositories.
-2. Add a reference to Mendz.Data.
-3. Add a reference to Mendz.Data.EntityFramework.
+2. Add a reference to [Mendz.Data](https://www.nuget.org/packages/Mendz.Data).
+3. Add a reference to [Mendz.Data.EntityFramework](https://www.nuget.org/packages/Mendz.Data.EntityFramework).
 4. Add a reference to [TestDbContext](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-TestDbContext).
-5. Add a reference to TestModels.
+5. Add a reference to [TestModels](https://github.com/etmendz/Mendz/wiki/Sample:-TestModels).
 6. Add a class file named TestRepository.cs, and enter the following:
 ```C#
 using Mendz.Data;
