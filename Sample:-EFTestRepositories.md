@@ -8,11 +8,11 @@
 using Mendz.Data;
 using Mendz.Data.EntityFramework;
 using Mendz.Data.Repository;
-using TestDbContext;
-using TestModels;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using TestDbContext;
+using TestModels;
 
 namespace EFTestRepositories
 {
