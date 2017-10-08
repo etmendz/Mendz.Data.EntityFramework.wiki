@@ -24,21 +24,3 @@ namespace TestDbContext
     }
 }
 ```
-In order for this to work in an application, appsettings.json must contain an entry/section for DataSettings.
-```C#
-{
-    "DataSettings": {
-        "ConnectionStrings": {
-            "EntityFrameworkConnectionString" : "connection string for TestContext"
-        }
-    }
-}
-```
-In the application startup or initialization routine, the DataSettings should be loaded into DataSettingOptions as follows:
-```C#
-        public Startup(IConfiguration configuration)
-        {
-            Configuration = configuration;
-            DataSettingOptions.Initialize(Configuration.GetSection("DataSettings").Get<DataSettings>());
-        }
-```
