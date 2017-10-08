@@ -9,5 +9,10 @@ Name | Description
 Date | Description
 ---- | -----------
 10/7/2017 | Released v1.0.0.
+## Examples
+* [TestDbContext](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-TestDbContext) shows how to create a semi-self-initializing DbContext instance.
+* [EFTestRepositories](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestRepositories) shows a sample repository that derives from EntityFrameworkDbRepositoryBase and implements the Mendz.Data.Repository CRUDS interfaces.
+* [TestController](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC-Controllers-TestController) shows how to use EFTestRepositories in a controller.
+* [EFTestMVC](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestMVC) walks through creating an ASP.Net Core MVC application using Mendz.Data and Mendz.Data.EntityFramework.
 ## Download
 [NuGet package](https://www.nuget.org/packages/Mendz.Data.EntityFramework/)
