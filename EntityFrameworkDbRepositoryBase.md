@@ -1,0 +1,12 @@
+# EntityFrameworkDbRepositoryBase&lt;D&gt;
+The base class for Entity Framework-compatible repositories. D is the DbContext instance's type.
+## Constructors
+None.
+## Properties
+Name | Description
+---- | -----------
+D DbDataContext | Gets or sets the DbContext instance.
+## Methods
+Name | Description
+---- | -----------
+Dispose() | Disposes the instance based on EntityFrameworkDbRepositoryBase.
