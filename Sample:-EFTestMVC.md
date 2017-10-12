@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 1. In Visual Studio, create a new ASP.Net Core MVC web project called EFTestMVC.
 2. Add a reference to [Mendz.Data](https://www.nuget.org/packages/Mendz.Data).
 3. Add a reference to [EFTestRepositories](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-EFTestRepositories).
