@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 # Welcome to the Mendz.Data.EntityFramework wiki!
 Mendz.Data.EntityFramework provides Mendz.Data-aware classes and types for creating Entity Framework-compatible contexts and repositories.
 ## Contents
