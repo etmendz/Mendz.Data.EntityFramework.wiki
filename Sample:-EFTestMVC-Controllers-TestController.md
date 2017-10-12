@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 1. In EFTestMVC's Controllers folder, add a class file named TestController.cs and enter the following:
 ```C#
 using EFTestRepositories;
