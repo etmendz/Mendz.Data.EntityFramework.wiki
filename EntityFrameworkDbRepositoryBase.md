@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 # EntityFrameworkDbRepositoryBase&lt;D&gt;
 The base class for Entity Framework-compatible repositories. D is the DbContext instance's type.
 ## Constructors
