@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 # EntityFrameworkDataSettingOption
 Provides the data setting options for DbContext instance access.
 ## Constructors
