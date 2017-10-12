@@ -8,7 +8,7 @@ Name | Description
 ## Announcements
 Date | Description
 ---- | -----------
-10/12/2017 | **Obsolete** See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for new recommendation and samples.
+10/12/2017 | **Obsolete** See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.
 10/7/2017 | Released v1.0.0.
 ## Examples
 * [TestDbContext](https://github.com/etmendz/Mendz.Data.EntityFramework/wiki/Sample:-TestDbContext) shows how to create a semi-self-initializing DbContext instance.
