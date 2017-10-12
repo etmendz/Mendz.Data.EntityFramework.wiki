@@ -1,3 +1,5 @@
+# ***Obsolete***
+*See [Mendz.Data Wiki](https://github.com/etmendz/Mendz.Data/wiki) for recommendation and samples.*
 1. In Visual Studio, create a .Net Core class library project called TestDbContext.
 2. Add a reference to [Mendz.Data](https://www.nuget.org/packages/Mendz.Data).
 3. Add a reference to [Mendz.Data.EntityFramework](https://www.nuget.org/packages/Mendz.Data.EntityFramework).
